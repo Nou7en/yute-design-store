@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yute Design | Carteras de Yute Ecológicas y Premium</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Descubre Yute Design: carteras de yute ecológicas, duraderas y elegantes, perfectas para la universidad o la oficina. Diseños únicos hechos a mano con impacto ambiental positivo.">
+  <meta name="keywords" content="carteras de yute, moda sostenible, carteras ecologicas, bolsos de yute, oficina y universidad, reciclaje yute">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yute Design | Carteras de Yute Ecológicas y Premium">
+  <meta property="og:description" content="Moda que respira. Estilo que protege. Carteras de fibra natural diseñadas para el día a día.">
+  <meta property="og:image" content="/Recursos/Cartera1.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/Recursos/Cartera1.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar" id="main-navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-leaf"></i></span>
+        <span class="logo-text">Yute<span>Design</span></span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active">Inicio</a>
+        <a href="#impacto" class="nav-link">Impacto Verde</a>
+        <a href="#catalogo" class="nav-link">Colección</a>
+        <a href="#personalizador" class="nav-link">Crea tu Yute</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn" aria-label="Abrir Carrito">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge-count">0</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu de Navegacion">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-tag"><i class="fa-solid fa-seedling"></i> Moda 100% Sostenible y Consciente</span>
+        <h1 class="hero-title">Moda que respira. Estilo que protege.</h1>
+        <p class="hero-description">
+          Carteras de yute premium diseñadas para resistir tu jornada en la universidad o la oficina. Elegancia natural, durabilidad artesanal e impacto ecológico real.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-primary">Ver Colección <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#personalizador" class="btn btn-outline">Crea tu Yute <i class="fa-solid fa-wand-magic-sparkles"></i></a>
+        </div>
+        <div class="hero-features">
+          <div class="feature-item">
+            <span class="feature-icon"><i class="fa-solid fa-earth-americas"></i></span>
+            <span>Biodegradable</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon"><i class="fa-solid fa-shield-heart"></i></span>
+            <span>Ultra Resistente</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon"><i class="fa-solid fa-hands-holding"></i></span>
+            <span>Hecho a Mano</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="visual-wrapper">
+          <div class="main-bag-card">
+            <img src="/Recursos/Cartera1.png" alt="Cartera de Yute Denim Colección" class="hero-main-img" id="hero-interactive-img">
+            <div class="floating-tag tag-top">
+              <span class="pulse-dot"></span>
+              <span>100% Fibra Orgánica</span>
+            </div>
+            <div class="floating-tag tag-bottom">
+              <span>Bolsillo Denim Upcycled</span>
+            </div>
+          </div>
+          <div class="decorative-blob"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eco-Video Section -->
+  <section class="eco-video-section" id="impacto">
+    <div class="video-background-container">
+      <!-- Video libre de derechos en bucle -->
+      <video autoplay muted loop playsinline class="bg-video">
+        <source src="/Recursos/Yute.mp4" type="video/mp4">
+        Tu navegador no soporta video en HTML5.
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+    
+    <div class="eco-container">
+      <div class="eco-content">
+        <span class="eco-subtitle">NUESTRO COMPROMISO</span>
+        <h2 class="eco-title">El Yute: Hilo de oro del planeta</h2>
+        <p class="eco-desc">
+          El yute es una planta de secano que necesita poca agua y ningún fertilizante químico. Absorbe toneladas de CO2 y se descompone de forma natural en semanas, a diferencia del poliéster y los sintéticos que dañan nuestro entorno por siglos.
+        </p>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-trash-can-slash"></i></div>
+            <div class="stat-number" id="stat-bags">0</div>
+            <div class="stat-label">Bolsas plásticas evitadas</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+            <div class="stat-number" id="stat-co2">0</div>
+            <div class="stat-label">kg de CO2 absorbidos/ha</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-droplet-slash"></i></div>
+            <div class="stat-number" id="stat-water">0</div>
+            <div class="stat-label">Litros de agua ahorrados</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section class="catalog-section" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Colección Actual</span>
+        <h2 class="section-title">Encuentra tu compañera diaria</h2>
+        <p class="section-subtitle">Modelos versátiles con compartimentos adaptados para laptops, cuadernos y accesorios esenciales de oficina y universidad.</p>
+        
+        <div class="catalog-filters" id="catalog-filters">
+          <button class="filter-btn active" data-filter="all">Todos los diseños</button>
+          <button class="filter-btn" data-filter="universidad">Universidad / Estilo Fresco</button>
+          <button class="filter-btn" data-filter="oficina">Oficina / Estilo Ejecutivo</button>
+        </div>
+      </div>
+      
+      <div class="products-grid" id="products-grid">
+        <!-- Renderizado dinámico por JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Customizer Section -->
+  <section class="customizer-section" id="personalizador">
+    <div class="container">
+      <div class="customizer-grid">
+        <div class="customizer-preview">
+          <div class="customizer-preview-container">
+            <h3 class="preview-title">Tu Diseño en Vivo</h3>
+            <div class="bag-canvas-wrapper">
+              <div class="bag-canvas" id="interactive-bag-canvas">
+                <!-- Base Bag Image -->
+                <img src="/Recursos/Cartera1.png" alt="Base Bag" class="canvas-base-img" id="canvas-base-img">
+                
+                <!-- Overlay Monogram -->
+                <div class="canvas-monogram" id="canvas-monogram">ABC</div>
+                
+                <!-- Overlay Decoration Icon or Patch -->
+                <div class="canvas-patch" id="canvas-patch">
+                  <i class="fa-solid fa-leaf"></i>
+                </div>
+              </div>
+            </div>
+            <div class="preview-meta">
+              <span class="custom-badge"><i class="fa-solid fa-palette"></i> Edición Personalizada</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="customizer-controls">
+          <span class="controls-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Personalización Artesanal</span>
+          <h2 class="controls-title">Crea una cartera única</h2>
+          <p class="controls-desc">Añade tu toque personal. Elige el estilo del asa, selecciona parches temáticos reciclados y estampa tus iniciales de forma gratuita.</p>
+          
+          <div class="control-group">
+            <label class="control-label">1. Estilo del Asa / Detalles</label>
+            <div class="options-grid" id="custom-details">
+              <button class="option-btn active" data-style="denim" data-img="/Recursos/Cartera1.png">
+                <span class="option-color color-blue"></span>
+                <span>Asas Denim Reciclado</span>
+              </button>
+              <button class="option-btn" data-style="green" data-img="/Recursos/Cartera2.png">
+                <span class="option-color color-green"></span>
+                <span>Asas Orgánicas Verdes</span>
+              </button>
+              <button class="option-btn" data-style="classic" data-img="/Recursos/Cartera3.png">
+                <span class="option-color color-tan"></span>
+                <span>Asas Fibra Clásica</span>
+              </button>
+            </div>
+          </div>
+          
+          <div class="control-group">
+            <label class="control-label">2. Apliques / Parches Ecológicos</label>
+            <div class="options-grid" id="custom-patches">
+              <button class="option-btn active" data-patch="leaf">
+                <i class="fa-solid fa-leaf"></i> Hoja Bordada
+              </button>
+              <button class="option-btn" data-patch="heart">
+                <i class="fa-solid fa-heart"></i> Corazón Denim
+              </button>
+              <button class="option-btn" data-patch="star">
+                <i class="fa-solid fa-star"></i> Estrella Textil
+              </button>
+              <button class="option-btn" data-patch="none">
+                Sin Aplique
+              </button>
+            </div>
+          </div>
+          
+          <div class="control-group">
+            <label class="control-label">3. Monograma de Iniciales (Máx 3 letras)</label>
+            <div class="monogram-input-wrapper">
+              <input type="text" id="monogram-input" maxlength="3" placeholder="Y.D" aria-label="Iniciales para monograma">
+              <div class="monogram-color-selector" id="monogram-colors">
+                <button class="color-dot active" data-color="#1f2d1d" style="background-color: #1f2d1d;" title="Oscuro"></button>
+                <button class="color-dot" data-color="#b85d38" style="background-color: #b85d38;" title="Terracota"></button>
+                <button class="color-dot" data-color="#ffffff" style="background-color: #ffffff;" title="Blanco"></button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="customizer-price-box">
+            <div class="price-row">
+              <span>Modelo Base + Personalización</span>
+              <span class="price-val" id="custom-total-price">$45.00</span>
+            </div>
+            <button class="btn btn-primary w-100" id="add-custom-to-cart">
+              Agregar Cartera Diseñada <i class="fa-solid fa-cart-plus"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar Shopping Cart Drawer -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer-content">
+      <div class="cart-header">
+        <h3>Tu Bolsa de Compra</h3>
+        <button class="close-cart-btn" id="close-cart-btn" aria-label="Cerrar Carrito">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      
+      <div class="cart-items" id="cart-items-container">
+        <!-- JS renderizado de ítems -->
+        <div class="cart-empty-state">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <p>Tu carrito está vacío. ¡Elige un diseño sustentable para comenzar!</p>
+        </div>
+      </div>
+      
+      <div class="cart-footer">
+        <div class="cart-summary-line">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-line">
+          <span>Envío Ecológico</span>
+          <span class="free-shipping">¡GRATIS!</span>
+        </div>
+        <div class="cart-summary-line total">
+          <span>Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <div class="cart-checkout-actions">
+          <button class="btn btn-primary w-100" id="proceed-to-checkout-btn">
+            Proceder al Pago Express <i class="fa-solid fa-credit-card"></i>
+          </button>
+          <button class="btn btn-text w-100" id="continue-shopping-btn">Continuar comprando</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Express Checkout Modal -->
+  <div class="checkout-modal" id="checkout-modal">
+    <div class="checkout-modal-container">
+      <div class="checkout-header">
+        <div class="checkout-title">
+          <i class="fa-solid fa-lock"></i>
+          <div>
+            <h3>Pago Seguro Express</h3>
+            <p>Conexión encriptada SSL de 256 bits</p>
+          </div>
+        </div>
+        <button class="close-checkout-btn" id="close-checkout-btn" aria-label="Cerrar modal de pago">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      
+      <div class="checkout-body">
+        <div class="order-summary-mini">
+          <h4>Resumen del Pedido (<span id="checkout-item-count">0</span> productos)</h4>
+          <div class="checkout-total-row">
+            <span>Total a pagar</span>
+            <span class="total-amount" id="checkout-total-amount">$0.00</span>
+          </div>
+        </div>
+        
+        <form class="checkout-form" id="checkout-form">
+          <button type="button" class="btn btn-outline-alt btn-sm w-100 mb-3" id="autofill-card-btn">
+            <i class="fa-solid fa-magic"></i> Autocompletar con Tarjeta de Prueba
+          </button>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkout-email">Correo Electrónico</label>
+              <input type="email" id="checkout-email" required placeholder="correo@ejemplo.com">
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkout-name">Nombre en la Tarjeta</label>
+              <input type="text" id="checkout-name" required placeholder="Juan Pérez">
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group card-number-group">
+              <label for="checkout-card">Número de Tarjeta</label>
+              <div class="card-input-wrapper">
+                <input type="text" id="checkout-card" required maxlength="19" placeholder="4000 1234 5678 9010">
+                <span class="card-brand-icon" id="card-brand-icon"><i class="fa-solid fa-credit-card"></i></span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="form-row cols-2">
+            <div class="form-group">
+              <label for="checkout-expiry">Vencimiento</label>
+              <input type="text" id="checkout-expiry" required maxlength="5" placeholder="MM/AA">
+            </div>
+            <div class="form-group">
+              <label for="checkout-cvc">CVC / CVV</label>
+              <input type="text" id="checkout-cvc" required maxlength="4" placeholder="123">
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn-primary w-100 mt-4" id="submit-payment-btn">
+            Pagar <span id="payment-btn-price">$0.00</span> <i class="fa-solid fa-shield-halved"></i>
+          </button>
+        </form>
+        
+        <!-- Processing State (Hidden initially) -->
+        <div class="checkout-processing" id="checkout-processing-state">
+          <div class="spinner"></div>
+          <h4>Procesando tu pago seguro...</h4>
+          <p>Por favor, no cierres esta ventana ni refresques la página.</p>
+        </div>
+        
+        <!-- Success State (Hidden initially) -->
+        <div class="checkout-success" id="checkout-success-state">
+          <div class="success-icon-wrapper">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h3>¡Pago Procesado con Éxito!</h3>
+          <p class="success-subtitle">Gracias por apoyar el comercio ético y sustentable.</p>
+          
+          <div class="receipt-card">
+            <div class="receipt-row">
+              <span>Código de Transacción</span>
+              <strong id="receipt-tx-code">YT-8924018A</strong>
+            </div>
+            <div class="receipt-row">
+              <span>Método de Pago</span>
+              <span>Visa terminado en <strong id="receipt-card-last4">9010</strong></span>
+            </div>
+            <div class="receipt-row">
+              <span>Total Debitado</span>
+              <strong class="receipt-total" id="receipt-total-val">$0.00</strong>
+            </div>
+          </div>
+          
+          <div class="eco-reward-banner">
+            <i class="fa-solid fa-seedling"></i>
+            <p>Con esta compra has evitado que <strong>50 bolsas de plástico</strong> terminen en el océano. ¡Compartamos el cambio!</p>
+          </div>
+          
+          <button class="btn btn-primary w-100" id="close-success-btn">Volver a la tienda</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-leaf"></i></span>
+            <span class="logo-text">Yute<span>Design</span></span>
+          </a>
+          <p class="footer-desc">Diseñamos soluciones sostenibles para el profesional y estudiante moderno. Hecho de yute 100% biodegradable de cultivo ético.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-group">
+          <h4>Colección</h4>
+          <ul>
+            <li><a href="#catalogo">Universidad</a></li>
+            <li><a href="#catalogo">Oficina</a></li>
+            <li><a href="#personalizador">Edición Personalizada</a></li>
+            <li><a href="#catalogo">Accesorios</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-group">
+          <h4>Sostenibilidad</h4>
+          <ul>
+            <li><a href="#impacto">Impacto Ecológico</a></li>
+            <li><a href="#impacto">¿Qué es el Yute?</a></li>
+            <li><a href="#">Comercio Ético</a></li>
+            <li><a href="#">Huella de Carbono</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4>Únete al Movimiento Verde</h4>
+          <p>Regístrate para recibir información sobre nuevos lanzamientos, eventos y un 10% de descuento en tu primer pedido.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Ingresa tu correo" required aria-label="Correo de suscripcion">
+            <button type="submit" aria-label="Suscribirse"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+          <div id="newsletter-success" class="newsletter-success-msg">¡Te has suscrito con éxito! 🌱</div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Yute Design. Todos los derechos reservados. Optimizado para Google Chrome. Diseñado con 🌱 en UDLA.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lógica de la aplicación -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
